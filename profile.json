@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "name": "Candidato Exemplo",
+  "email": "candidato@example.com",
+  "phone": "(00) 00000-0000",
+  "location": "Brasil",
+  "linkedin": "https://example.com/perfil",
+  "sources": [],
+  "summary": {
+    "pt": "Profissional fictício com experiência em suporte ao usuário.",
+    "en": "Fictional professional with user support experience."
+  },
+  "skills": [
+    {
+      "id": "support",
+      "pt": "Suporte ao usuário e atendimento de chamados",
+      "en": "User support and ticket handling",
+      "aliases": [
+        "suporte",
+        "support",
+        "chamados",
+        "tickets",
+        "help desk",
+        "service desk"
+      ],
+      "source": "cv_full"
+    },
+    {
+      "id": "windows",
+      "pt": "Windows 10/11, instalação e formatação",
+      "en": "Windows 10/11, installation and system setup",
+      "aliases": [
+        "windows",
+        "sistemas operacionais"
+      ],
+      "source": "cv_full"
+    },
+    {
+      "id": "hardware",
+      "pt": "Diagnóstico de hardware e manutenção preventiva",
+      "en": "Hardware diagnostics and preventive maintenance",
+      "aliases": [
+        "hardware",
+        "maintenance",
+        "manutenção",
+        "troubleshooting"
+      ],
+      "source": "cv_full"
+    },
+    {
+      "id": "excel",
+      "pt": "Excel avançado e inventário de ativos",
+      "en": "Advanced Excel and asset inventory",
+      "aliases": [
+        "excel",
+        "inventário",
+        "inventory",
+        "spreadsheet",
+        "planilha"
+      ],
+      "source": "cv_admin"
+    },
+    {
+      "id": "office",
+      "pt": "Microsoft Office, Word, Outlook e LibreOffice",
+      "en": "Microsoft Office, Word, Outlook and LibreOffice",
+      "aliases": [
+        "office",
+        "word",
+        "outlook",
+        "libreoffice"
+      ],
+      "source": "cv_admin"
+    },
+    {
+      "id": "admin",
+      "pt": "Organização de documentos, registros e prazos",
+      "en": "Document organization, records and deadline management",
+      "aliases": [
+        "administrat",
+        "document",
+        "records",
+        "registros"
+      ],
+      "source": "cv_admin"
+    },
+    {
+      "id": "network",
+      "pt": "TCP/IP e DNS básicos, roteadores e impressoras",
+      "en": "Basic TCP/IP and DNS; routers and printers",
+      "aliases": [
+        "network",
+        "redes",
+        "tcp/ip",
+        "dns",
+        "printer",
+        "impressora"
+      ],
+      "source": "cv_full"
+    },
+    {
+      "id": "linux",
+      "pt": "Linux Ubuntu básico e VirtualBox",
+      "en": "Basic Ubuntu Linux and VirtualBox",
+      "aliases": [
+        "linux",
+        "ubuntu",
+        "virtualbox"
+      ],
+      "source": "cv_full"
+    },
+    {
+      "id": "data",
+      "pt": "Power BI e SQL básicos",
+      "en": "Basic Power BI and SQL",
+      "aliases": [
+        "power bi",
+        "sql",
+        "dados",
+        "data"
+      ],
+      "source": "cv_admin"
+    },
+    {
+      "id": "coding",
+      "pt": "Python, HTML, CSS, JavaScript e Git básicos",
+      "en": "Basic Python, HTML, CSS, JavaScript and Git",
+      "aliases": [
+        "python",
+        "html",
+        "css",
+        "javascript",
+        "git"
+      ],
+      "source": "cv_admin"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Empresa Exemplo",
+      "role": {
+        "pt": "Assistente de suporte",
+        "en": "Support assistant"
+      },
+      "dates": "2024–2025",
+      "source": "example",
+      "bullets": [
+        {
+          "pt": "Atendimento de chamados fictícios.",
+          "en": "Handled fictional support tickets.",
+          "tags": "support"
+        }
+      ]
+    }
+  ],
+  "education": {
+    "pt": "Formação fictícia em tecnologia.",
+    "en": "Fictional technology education.",
+    "source": "example"
+  },
+  "courses": {
+    "pt": "Curso fictício.",
+    "en": "Fictional course.",
+    "source": "example"
+  },
+  "languages": {
+    "pt": "Português e inglês B1 (dados fictícios).",
+    "en": "Portuguese and B1 English (fictional data).",
+    "source": "example"
+  },
+  "answers": {},
+  "unresolved": [],
+  "user_corrections": {}
+}
