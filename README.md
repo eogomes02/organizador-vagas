@@ -1,21 +1,35 @@
 # Organizador de vagas
 
-Aplicação local em Python para pesquisar vagas em APIs públicas, filtrar resultados e acompanhar candidaturas em SQLite.
+Aplicação local em Python para pesquisar vagas remotas em APIs públicas, filtrar resultados e acompanhar candidaturas em SQLite. O perfil incluído neste repositório é **fictício** e serve apenas para demonstração.
 
-## Estado da publicação
+## Funcionalidades
 
-O código está sendo preparado para publicação. A versão local contém um perfil profissional e documentos pessoais, que precisam ser substituídos por dados fictícios antes do envio. Este repositório apresenta o projeto enquanto a versão pública é revisada.
+- Consulta às fontes públicas Remotive e Himalayas.
+- Filtros de elegibilidade e prevenção de vagas duplicadas.
+- Painel local de acompanhamento.
+- Geração de currículo PDF/DOCX a partir de um perfil JSON.
+- Suíte com 33 testes automatizados.
 
-## Funcionalidades verificadas na versão local
+## Testes
 
-- Busca nas fontes públicas Remotive e Himalayas.
-- Filtros e prevenção de registros duplicados.
-- Painel local para acompanhar vagas.
-- Geração de documentos a partir de dados do perfil.
-- 33 testes automatizados aprovados localmente.
+Requer Python 3.11 ou superior. Na raiz do projeto:
 
-O fluxo de candidatura automática depende das regras de cada plataforma e não foi demonstrado como envio real neste repositório.
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m unittest discover -s tests
+```
+
+Os 33 testes passaram na cópia pública antes da publicação.
+
+## Dados de demonstração
+
+`profile.json` contém somente informações fictícias. Substitua os campos por seus próprios dados **em uma cópia local**. Evite publicar currículos, bancos de dados e arquivos de sessão.
+
+## Limitações
+
+A consulta de vagas não equivale a uma candidatura enviada. O projeto não contém adaptadores de envio automático habilitados por padrão. Qualquer integração com formulários externos exige configuração específica e confirmação de sucesso.
 
 ## Desenvolvimento
 
-Projeto desenvolvido com assistência de IA. Reviso o comportamento, executo testes e documento limites observados.
+Projeto desenvolvido com assistência de IA. Os fluxos e testes foram revisados durante a preparação desta versão pública.
