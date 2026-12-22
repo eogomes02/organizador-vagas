@@ -1,0 +1,10 @@
+{
+  "daily_limit": 3,
+  "queries": ["suporte", "help desk", "service desk", "technical support", "administrativo", "administrative", "infrastructure junior"],
+  "sources": ["remotive", "himalayas"],
+  "search_pages": 1,
+  "adapters": [],
+  "artifact_ttl_hours": 24,
+  "notes": "Envio automático exige adaptador específico e permissão documentada. Nenhuma API de IA é usada."
+}
+
